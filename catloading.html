@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Loading…</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: black;
+      font-family: sans-serif;
+    }
+
+    .loader {
+      text-align: center;
+    }
+
+    .loader img {
+      width: 180px;
+      /* ここでサイズ調整 */
+      /* filter: invert(1); GIFが黒い場合 → 白にしたい時 */
+    }
+
+    .text {
+      margin-top: 20px;
+      font-size: 20px;
+      letter-spacing: 2px;
+      animation: blink 1.2s infinite;
+    }
+
+    @keyframes blink {
+      0% {
+        opacity: 0.2;
+      }
+
+      50% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0.2;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="loader">
+    <img src="nekowalk1.gif" alt="loading">
+    <div class="text">Loading…</div>
+  </div>
+
+</body>
+
+</html>
